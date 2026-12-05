@@ -125,3 +125,6 @@ html[dir="rtl"] .hero-ar { order: -2; }
 html[dir="rtl"] .hero-rule { order: -1; }
 html[dir="rtl"] .hero-fr { text-align: left; }
 html[dir="rtl"] .hero-fr p { margin-inline-end: auto; }
+
+.contact { margin: 32px 0 0; font-weight: 500; }
+.contact a { font-weight: 600; }
