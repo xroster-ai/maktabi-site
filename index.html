@@ -3,133 +3,303 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Maktabi — logiciel de cabinet, vos données restent chez vous</title>
+<title>Maktabi — le logiciel de cabinet qui garde vos données chez vous</title>
 <meta name="description" content="Maktabi gère dossiers, audiences, documents et honoraires sur l'ordinateur du cabinet. Données chiffrées au cabinet, chiffrement post-quantique, en français et en arabe.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<meta property="og:title" content="Maktabi — vos dossiers restent au cabinet">
+<meta property="og:title" content="Maktabi — gérez votre cabinet en toute confiance">
 <meta property="og:description" content="Logiciel de gestion de cabinet installé chez vous, chiffré, en français et en arabe.">
 <meta property="og:image" content="https://maktabi.org/assets/favicon-512.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" as="image" href="assets/hero-desk-1280.webp" type="image/webp">
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/site.js" defer></script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-gavel" viewBox="0 0 24 24"><path d="M14 13l-7.5 7.5a2.1 2.1 0 0 1-3-3L11 10"/><path d="M16 16l6-6"/><path d="M8 8l6-6"/><path d="M9 7l8 8"/><path d="M21 11l-8-8"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M4 2v20l3-2 3 2 3-2 3 2 3-2 1 .7V2l-3 2-3-2-3 2-3-2-3 2z"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M22 7l-10 6L2 7"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="11" rx="3"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  </defs>
+</svg>
+
 <a class="skip" href="#contenu"><span class="fr">Aller au contenu</span><span class="ar">انتقل إلى المحتوى</span></a>
 
-<header class="top">
-  <a class="brand" href="./" aria-label="Maktabi">
-    <img src="assets/mark.svg" alt="" width="40" height="31"><span class="brand-name">Maktabi <span lang="ar">مكتبي</span></span>
-  </a>
-  <nav aria-label="Navigation">
-    <a href="#avocats"><span class="fr">Avocats</span><span class="ar">المحامون</span></a>
-    <a href="#securite"><span class="fr">Sécurité</span><span class="ar">الأمان</span></a>
-    <a href="#telecharger"><span class="fr">Télécharger</span><span class="ar">التحميل</span></a>
-    <button type="button" class="lang" data-lang-toggle><span class="fr" lang="ar">العربية</span><span class="ar" lang="fr">Français</span></button>
+<header class="site-header">
+  <nav class="container site-nav" aria-label="Navigation">
+    <a class="logo" href="./" aria-label="Maktabi">
+      <img src="assets/mark.svg" alt="" width="40" height="31"><span>Maktabi</span>
+    </a>
+    <div class="nav-links">
+      <a href="#fonctions"><span class="fr">Fonctions</span><span class="ar">الوظائف</span></a>
+      <a href="#securite"><span class="fr">Sécurité</span><span class="ar">الأمان</span></a>
+      <a href="#maroc"><span class="fr">Maroc</span><span class="ar">المغرب</span></a>
+      <a href="#produits"><span class="fr">Produits</span><span class="ar">المنتجات</span></a>
+    </div>
+    <div class="nav-actions">
+      <div class="segmented" role="group" aria-label="Langue / اللغة">
+        <button type="button" data-lang="fr" lang="fr">FR</button>
+        <button type="button" data-lang="ar" lang="ar">ع</button>
+      </div>
+      <a class="btn btn-primary btn-sm" href="#telecharger"><span class="fr">Essai gratuit</span><span class="ar">تجربة مجانية</span></a>
+    </div>
   </nav>
 </header>
 
 <main id="contenu">
-<section class="hero" aria-labelledby="titre">
-  <div class="hero-col hero-fr" lang="fr" dir="ltr">
-    <h1 id="titre">Vos dossiers restent au&nbsp;cabinet.</h1>
-    <p>Maktabi gère les dossiers, les audiences, les documents et les honoraires sur l'ordinateur du cabinet. Les données sont chiffrées chez vous, pas sur le serveur d'un éditeur.</p>
-  </div>
-  <div class="hero-rule" aria-hidden="true"></div>
-  <div class="hero-col hero-ar" lang="ar" dir="rtl">
-    <p class="h1-ar">ملفاتكم تبقى في&nbsp;مكتبكم.</p>
-    <p>يدير مكتبي الملفات والجلسات والوثائق والأتعاب على حاسوب المكتب. البيانات مشفرة عندكم، لا على خادم أي ناشر.</p>
-  </div>
-  <div class="hero-actions">
-    <a class="btn primary" href="#telecharger"><span class="fr">Essayer 14 jours</span><span class="ar">جرّبوا 14 يوماً</span></a>
-    <a class="btn" href="#avocats"><span class="fr">Ce que fait Maktabi</span><span class="ar">ماذا يفعل مكتبي</span></a>
+<section class="hero hero--photo">
+  <picture class="hero-media" aria-hidden="true">
+    <source type="image/webp" srcset="assets/hero-desk-768.webp 768w, assets/hero-desk-1280.webp 1280w, assets/hero-desk-1920.webp 1920w" sizes="100vw">
+    <img src="assets/hero-desk-1280.webp" alt="" width="1280" height="720" fetchpriority="high" decoding="async">
+  </picture>
+  <div class="hero-scrim" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <h1><span class="fr">Gérez votre cabinet en toute <span class="accent">confiance</span></span><span class="ar">أديروا مكتبكم <span class="accent">بكل ثقة</span></span></h1>
+    <p class="fr">Dossiers, audiences, documents et honoraires sur l'ordinateur du cabinet. Vos données restent chez vous, chiffrées, en français et en arabe.</p>
+    <p class="ar">الملفات والجلسات والوثائق والأتعاب على حاسوب المكتب. تبقى بياناتكم عندكم، مشفرة، بالفرنسية والعربية.</p>
+    <div class="hero-buttons">
+      <a class="btn btn-primary" href="#telecharger"><svg class="ic"><use href="#i-download"/></svg><span class="fr">Essai gratuit 14 jours</span><span class="ar">تجربة مجانية 14 يوماً</span></a>
+      <a class="btn btn-outline" href="#fonctions"><span class="fr">Découvrir les fonctions</span><span class="ar">اكتشفوا الوظائف</span></a>
+    </div>
+    <ul class="hero-features">
+      <li><svg class="ic"><use href="#i-calendar"/></svg><span class="fr">Dossiers et audiences</span><span class="ar">الملفات والجلسات</span></li>
+      <li><svg class="ic"><use href="#i-users"/></svg><span class="fr">Travail en équipe</span><span class="ar">العمل الجماعي</span></li>
+      <li><svg class="ic"><use href="#i-receipt"/></svg><span class="fr">Honoraires et comptabilité</span><span class="ar">الأتعاب والمحاسبة</span></li>
+      <li><svg class="ic"><use href="#i-shield"/></svg><span class="fr">Chiffrement post-quantique</span><span class="ar">تشفير ما بعد الكمّ</span></li>
+    </ul>
   </div>
 </section>
 
-<section class="products" aria-label="Produits">
-  <article class="folder" id="avocats">
-    <div class="folder-tab"><span class="fr">Avocats</span><span class="ar">المحامون</span></div>
-    <div class="folder-body">
-      <h2><span class="fr">Maktabi pour les cabinets d'avocats</span><span class="ar">مكتبي لمكاتب المحاماة</span></h2>
-      <p class="lead"><span class="fr">Disponible pour Windows et Mac, en français et en arabe.</span><span class="ar">متوفر لويندوز وماك، بالفرنسية والعربية.</span></p>
-      <div class="features">
-        <div>
-          <h3><span class="fr">Dossiers et audiences</span><span class="ar">الملفات والجلسات</span></h3>
-          <p class="fr">Procédures, parties et étapes par dossier. Agenda des audiences, rôle imprimable par tribunal, rappels avant chaque audience. Calcul des délais de recours. 183 juridictions marocaines. Reprise des suivis mahakim.ma par copier-coller.</p>
-          <p class="ar">المساطر والأطراف والمراحل لكل ملف. مفكرة الجلسات، رول قابل للطباعة حسب المحكمة، تذكير قبل كل جلسة. حساب آجال الطعن. 183 محكمة مغربية. استيراد متابعات mahakim.ma بالنسخ واللصق.</p>
-        </div>
-        <div>
-          <h3><span class="fr">Documents et preuves</span><span class="ar">الوثائق والأدلة</span></h3>
-          <p class="fr">Lecture des scans en arabe et en français (OCR), recherche dans tout le cabinet, classement des documents du scanner. Conversations WhatsApp exportées, lisibles et imprimables. Examen des vidéos et photos : traces de logiciels d'IA ou de retouche dans le fichier.</p>
-          <p class="ar">قراءة الوثائق الممسوحة بالعربية والفرنسية، البحث في كل المكتب، ترتيب وثائق الماسح. محادثات واتساب المصدرة مقروءة وقابلة للطباعة. فحص الفيديوهات والصور: آثار برامج الذكاء الاصطناعي أو التعديل داخل الملف.</p>
-        </div>
-        <div>
-          <h3><span class="fr">Honoraires et comptabilité</span><span class="ar">الأتعاب والمحاسبة</span></h3>
-          <p class="fr">Notes d'honoraires en français ou en arabe, TVA, encaissements, fonds des clients, grand livre selon le CGNC et export pour votre comptable.</p>
-          <p class="ar">مذكرات أتعاب بالفرنسية أو العربية، الضريبة على القيمة المضافة، المقبوضات، أموال الموكلين، دفتر الأستاذ وفق المدونة العامة للتطبيع المحاسبي وتصدير لمحاسبكم.</p>
-        </div>
-        <div>
-          <h3><span class="fr">Équipe et clients</span><span class="ar">الفريق والموكلون</span></h3>
-          <p class="fr">Rôles et accès par personne, échanges internes (instructions, approbations), rédaction d'actes avec modèles du cabinet. Espace client sur téléphone : état du dossier, prochaine audience, pièces partagées.</p>
-          <p class="ar">أدوار وصلاحيات لكل شخص، مراسلات داخلية (تعليمات، موافقات)، تحرير العقود بنماذج المكتب. فضاء الموكل على الهاتف: حالة الملف، الجلسة المقبلة، الوثائق المشاركة.</p>
-        </div>
+<section id="fonctions" class="features">
+  <div class="container">
+    <div class="section-title">
+      <h2><span class="fr">Tout ce dont votre cabinet a besoin.</span><span class="ar">كل ما يحتاجه مكتبكم.</span></h2>
+      <p class="fr">Du premier rendez-vous à la note d'honoraires, au même endroit.</p>
+      <p class="ar">من الموعد الأول إلى مذكرة الأتعاب، في مكان واحد.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon"><svg class="ic"><use href="#i-gavel"/></svg></div>
+        <h3><span class="fr">Dossiers et audiences</span><span class="ar">الملفات والجلسات</span></h3>
+        <p class="fr">Procédures, parties et étapes par dossier. Agenda des audiences, rôle imprimable par tribunal, rappels pour toute l'équipe, calcul des délais de recours.</p>
+        <p class="ar">المساطر والأطراف والمراحل لكل ملف. مفكرة الجلسات، رول قابل للطباعة حسب المحكمة، تذكير لكل الفريق، حساب آجال الطعن.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg class="ic"><use href="#i-file"/></svg></div>
+        <h3><span class="fr">Documents et preuves</span><span class="ar">الوثائق والأدلة</span></h3>
+        <p class="fr">Scans lus en arabe et en français, recherche dans tout le cabinet, classement des documents du scanner. Conversations WhatsApp et examen des vidéos et photos.</p>
+        <p class="ar">قراءة الوثائق الممسوحة بالعربية والفرنسية، البحث في كل المكتب، ترتيب وثائق الماسح. محادثات واتساب وفحص الفيديوهات والصور.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg class="ic"><use href="#i-phone"/></svg></div>
+        <h3><span class="fr">Espace client</span><span class="ar">فضاء الموكل</span></h3>
+        <p class="fr">Vos clients suivent leur dossier sur téléphone : état, prochaine audience, pièces partagées, messages — dans la langue qu'ils préfèrent.</p>
+        <p class="ar">يتابع موكلوكم ملفهم على الهاتف: الحالة، الجلسة المقبلة، الوثائق المشاركة، الرسائل — باللغة التي يفضلونها.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg class="ic"><use href="#i-pen"/></svg></div>
+        <h3><span class="fr">Rédaction</span><span class="ar">التحرير</span></h3>
+        <p class="fr">Actes et courriers à partir des modèles du cabinet, en français ou en arabe. Assistance par IA en option, avec les clés de votre cabinet.</p>
+        <p class="ar">عقود ومراسلات انطلاقاً من نماذج المكتب، بالفرنسية أو العربية. مساعدة بالذكاء الاصطناعي اختيارية، بمفاتيح مكتبكم.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg class="ic"><use href="#i-receipt"/></svg></div>
+        <h3><span class="fr">Honoraires et comptabilité</span><span class="ar">الأتعاب والمحاسبة</span></h3>
+        <p class="fr">Notes d'honoraires en dirhams avec TVA, encaissements, fonds des clients, grand livre selon le CGNC et export pour votre comptable.</p>
+        <p class="ar">مذكرات أتعاب بالدرهم مع الضريبة على القيمة المضافة، المقبوضات، أموال الموكلين، دفتر الأستاذ وفق المدونة المحاسبية وتصدير لمحاسبكم.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg class="ic"><use href="#i-chat"/></svg></div>
+        <h3><span class="fr">Échanges internes</span><span class="ar">المراسلات الداخلية</span></h3>
+        <p class="fr">Messages, instructions et approbations entre collaborateurs, par dossier, chiffrés. Rôles et accès réglés personne par personne.</p>
+        <p class="ar">رسائل وتعليمات وموافقات بين الزملاء، لكل ملف، مشفرة. أدوار وصلاحيات مضبوطة شخصاً بشخص.</p>
       </div>
     </div>
-  </article>
-
-  <article class="folder folder-soon" id="sante">
-    <div class="folder-tab"><span class="fr">Médecins</span><span class="ar">الأطباء</span></div>
-    <div class="folder-body">
-      <p class="stamp" aria-label="En préparation"><span class="fr">En préparation</span><span class="ar">قيد الإعداد</span></p>
-      <h2><span class="fr">Maktabi Santé pour les cabinets médicaux</span><span class="ar">مكتبي الصحة للعيادات الطبية</span></h2>
-      <p class="fr">Les mêmes principes pour les dossiers des patients : installés au cabinet, chiffrés, consultables seulement par l'équipe soignante. Rendez-vous, documents et ordonnances. Pas encore disponible.</p>
-      <p class="ar">نفس المبادئ لملفات المرضى: مثبتة في العيادة، مشفرة، لا يطلع عليها إلا الفريق المعالج. المواعيد والوثائق والوصفات. غير متوفر بعد.</p>
-    </div>
-  </article>
-</section>
-
-<section class="security" id="securite" aria-labelledby="t-sec">
-  <h2 id="t-sec"><span class="fr">Ce qui protège vos données</span><span class="ar">ما يحمي بياناتكم</span></h2>
-  <dl class="facts">
-    <div><dt><span class="fr">Au cabinet</span><span class="ar">في المكتب</span></dt>
-      <dd class="fr">La base et les documents sont sur l'ordinateur principal du cabinet, chiffrés en AES-256. Une phrase de récupération, que vous seul gardez, permet de restaurer une sauvegarde.</dd>
-      <dd class="ar">قاعدة البيانات والوثائق على الحاسوب الرئيسي للمكتب، مشفرة بـ AES-256. عبارة استرجاع تحتفظون بها وحدكم تسمح باسترجاع النسخة الاحتياطية.</dd></div>
-    <div><dt><span class="fr">Entre les postes</span><span class="ar">بين الحواسيب</span></dt>
-      <dd class="fr">Les ordinateurs du cabinet se connectent en HTTPS avec un échange de clés post-quantique (ML-KEM) : ce qui passe sur le réseau aujourd'hui ne pourra pas être déchiffré plus tard par un ordinateur quantique.</dd>
-      <dd class="ar">تتصل حواسيب المكتب عبر HTTPS بتبادل مفاتيح ما بعد الكمّ (ML-KEM): ما يمر عبر الشبكة اليوم لا يمكن لحاسوب كمّي فك تشفيره لاحقاً.</dd></div>
-    <div><dt><span class="fr">Hors du cabinet</span><span class="ar">خارج المكتب</span></dt>
-      <dd class="fr">L'accès à distance et l'espace client passent par le compte Cloudflare du cabinet, avec double authentification. L'éditeur de Maktabi n'héberge rien et ne voit rien.</dd>
-      <dd class="ar">يمر الولوج عن بعد وفضاء الموكل عبر حساب Cloudflare الخاص بالمكتب، مع التحقق بخطوتين. ناشر مكتبي لا يستضيف شيئاً ولا يرى شيئاً.</dd></div>
-    <div><dt><span class="fr">Licence</span><span class="ar">الترخيص</span></dt>
-      <dd class="fr">Achetée une fois et vérifiée sans connexion : pas d'abonnement, pas de compte chez l'éditeur. Signée en double, dont une signature post-quantique (ML-DSA).</dd>
-      <dd class="ar">تُشترى مرة واحدة ويُتحقق منها دون اتصال: لا اشتراك ولا حساب لدى الناشر. موقعة مرتين، إحداهما توقيع ما بعد الكمّ (ML-DSA).</dd></div>
-  </dl>
-</section>
-
-<section class="download" id="telecharger" aria-labelledby="t-dl">
-  <h2 id="t-dl"><span class="fr">Télécharger Maktabi</span><span class="ar">تحميل مكتبي</span></h2>
-  <p class="fr">Version 0.3.0. Installez Maktabi sur l'ordinateur qui reste au cabinet ; les autres postes s'y connectent depuis leur navigateur. Essai complet de 14 jours, sans carte bancaire.</p>
-  <p class="ar">الإصدار 0.3.0. ثبتوا مكتبي على الحاسوب الذي يبقى في المكتب؛ وتتصل به الحواسيب الأخرى من متصفحها. تجربة كاملة لمدة 14 يوماً، دون بطاقة بنكية.</p>
-  <div class="dl-buttons">
-    <a class="btn primary" data-dl="win" href="https://github.com/xroster-ai/maktabi-releases/releases/download/v0.3.0/Maktabi-Setup-0.3.0-x64.exe">
-      <span class="fr">Windows 10 ou 11 (64 bits)</span><span class="ar">ويندوز 10 أو 11 (64 بت)</span></a>
-    <a class="btn primary" data-dl="mac" href="https://github.com/xroster-ai/maktabi-releases/releases/download/v0.3.0/Maktabi-0.3.0-arm64.dmg">
-      <span class="fr">Mac avec puce Apple (macOS 13 ou plus)</span><span class="ar">ماك بشريحة Apple (macOS 13 أو أحدث)</span></a>
   </div>
-  <p class="note fr">Windows affiche « Windows a protégé votre ordinateur » tant que l'installateur n'est pas signé : cliquez « Informations complémentaires », puis « Exécuter quand même ». Empreintes SHA-256 et notes de version : <a href="https://github.com/xroster-ai/maktabi-releases/releases">page des versions</a>.</p>
-  <p class="note ar">يظهر ويندوز «حمى ويندوز جهاز الكمبيوتر الخاص بك» ما دام المثبت غير موقع: انقروا «معلومات إضافية» ثم «تشغيل على أي حال». بصمات SHA-256 وملاحظات الإصدار: <a href="https://github.com/xroster-ai/maktabi-releases/releases">صفحة الإصدارات</a>.</p>
-  <ol class="steps">
-    <li><span class="fr">Installez et suivez l'assistant : nom du cabinet, compte du responsable, dossier des données, phrase de récupération.</span><span class="ar">ثبتوا واتبعوا المساعد: اسم المكتب، حساب المسؤول، مجلد البيانات، عبارة الاسترجاع.</span></li>
-    <li><span class="fr">Invitez vos collaborateurs depuis Cabinet › Équipe.</span><span class="ar">ادعوا زملاءكم من المكتب › الفريق.</span></li>
-    <li><span class="fr">Pour continuer après l'essai, installez le fichier de licence dans Cabinet › Licence.</span><span class="ar">للاستمرار بعد التجربة، ثبتوا ملف الترخيص في المكتب › الترخيص.</span></li>
-  </ol>
-  <p class="contact"><span class="fr">Une question, une licence, une démonstration au cabinet : écrivez à</span><span class="ar">لسؤال أو ترخيص أو عرض في مكتبكم، راسلونا على</span> <a href="mailto:contact@maktabi.org">contact@maktabi.org</a></p>
+</section>
+
+<section id="securite" class="ai-section">
+  <div class="container ai-content">
+    <div class="ai-text">
+      <h2><span class="fr">Vos données ne quittent pas le cabinet.</span><span class="ar">بياناتكم لا تغادر المكتب.</span></h2>
+      <p class="fr">Maktabi s'installe sur l'ordinateur du cabinet. L'éditeur n'héberge rien et ne voit rien.</p>
+      <p class="ar">يُثبَّت مكتبي على حاسوب المكتب. الناشر لا يستضيف شيئاً ولا يرى شيئاً.</p>
+      <ul class="benefits-list">
+        <li><svg class="ic"><use href="#i-check"/></svg><span class="fr">Base et documents chiffrés en AES-256 sur l'ordinateur principal ; phrase de récupération gardée par vous seul.</span><span class="ar">قاعدة البيانات والوثائق مشفرة بـ AES-256 على الحاسوب الرئيسي؛ عبارة استرجاع تحتفظون بها وحدكم.</span></li>
+        <li><svg class="ic"><use href="#i-check"/></svg><span class="fr">Postes du cabinet en HTTPS avec échange de clés post-quantique (ML-KEM).</span><span class="ar">حواسيب المكتب عبر HTTPS مع تبادل مفاتيح ما بعد الكمّ (ML-KEM).</span></li>
+        <li><svg class="ic"><use href="#i-check"/></svg><span class="fr">Accès à distance et espace client par le compte Cloudflare du cabinet, avec double authentification.</span><span class="ar">الولوج عن بعد وفضاء الموكل عبر حساب Cloudflare الخاص بالمكتب، مع التحقق بخطوتين.</span></li>
+        <li><svg class="ic"><use href="#i-check"/></svg><span class="fr">Licence achetée une fois, vérifiée sans connexion, signée en double (Ed25519 et ML-DSA).</span><span class="ar">ترخيص يُشترى مرة واحدة، يُتحقق منه دون اتصال، بتوقيعين (Ed25519 و ML-DSA).</span></li>
+        <li><svg class="ic"><use href="#i-check"/></svg><span class="fr">Les données personnelles de vos clients restent sous votre seul contrôle (loi 09-08).</span><span class="ar">تبقى المعطيات الشخصية لموكليكم تحت مراقبتكم وحدكم (القانون 09-08).</span></li>
+      </ul>
+    </div>
+    <div class="ai-image" aria-hidden="true">
+      <div class="ai-panel">
+        <svg class="ic ic-xl"><use href="#i-lock"/></svg>
+        <p class="panel-title"><span class="fr">Chiffré au cabinet</span><span class="ar">مشفر في المكتب</span></p>
+        <p class="panel-sub">AES-256 · ML-KEM · ML-DSA</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="maroc" class="testimonials">
+  <div class="container">
+    <div class="section-title">
+      <h2><span class="fr">Conçu pour le Maroc.</span><span class="ar">مصمم للمغرب.</span></h2>
+      <p class="fr">Les juridictions, les procédures et la fiscalité d'un cabinet marocain, en français et en arabe.</p>
+      <p class="ar">محاكم ومساطر وضرائب مكتب مغربي، بالفرنسية والعربية.</p>
+    </div>
+    <div class="testimonial-grid">
+      <div class="testimonial-card">
+        <span class="law-tag"><span class="fr">Juridictions</span><span class="ar">المحاكم</span></span>
+        <h4><span class="fr">183 tribunaux et cours</span><span class="ar">183 محكمة</span></h4>
+        <p class="fr">Première instance, appel, cassation, sections de la famille et centres de juge résident, avec leurs délais.</p>
+        <p class="ar">الابتدائية والاستئناف والنقض وأقسام قضاء الأسرة ومراكز القاضي المقيم، مع آجالها.</p>
+      </div>
+      <div class="testimonial-card">
+        <span class="law-tag">mahakim.ma</span>
+        <h4><span class="fr">Suivi des procédures</span><span class="ar">تتبع المساطر</span></h4>
+        <p class="fr">Collez le suivi d'un dossier depuis mahakim.ma : les étapes et la prochaine audience sont reprises dans Maktabi.</p>
+        <p class="ar">ألصقوا تتبع الملف من mahakim.ma: تُدرج المراحل والجلسة المقبلة في مكتبي.</p>
+      </div>
+      <div class="testimonial-card">
+        <span class="law-tag"><span class="fr">Bilingue</span><span class="ar">ثنائي اللغة</span></span>
+        <h4><span class="fr">Français et arabe</span><span class="ar">الفرنسية والعربية</span></h4>
+        <p class="fr">Interface, actes, notes d'honoraires et espace client dans les deux langues, de droite à gauche quand il le faut.</p>
+        <p class="ar">الواجهة والعقود ومذكرات الأتعاب وفضاء الموكل باللغتين، من اليمين إلى اليسار عند الحاجة.</p>
+      </div>
+      <div class="testimonial-card">
+        <span class="law-tag"><span class="fr">Fiscalité</span><span class="ar">الضرائب</span></span>
+        <h4><span class="fr">TVA, CGNC, fonds clients</span><span class="ar">الضريبة، المدونة المحاسبية، أموال الموكلين</span></h4>
+        <p class="fr">TVA à l'encaissement, avance d'IR, fonds des clients suivis à part, export pour l'expert-comptable.</p>
+        <p class="ar">الضريبة عند التحصيل، تسبيق الضريبة على الدخل، أموال الموكلين على حدة، تصدير للخبير المحاسب.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="produits" class="pricing">
+  <div class="container">
+    <div class="section-title">
+      <h2><span class="fr">Deux métiers, les mêmes principes.</span><span class="ar">مهنتان، ونفس المبادئ.</span></h2>
+      <p class="fr">Installé chez vous, chiffré, sans abonnement imposé.</p>
+      <p class="ar">مثبت عندكم، مشفر، دون اشتراك مفروض.</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="price-card popular">
+        <span class="price-badge"><span class="fr">Disponible</span><span class="ar">متوفر</span></span>
+        <div class="price-header">
+          <div class="price-amount">Maktabi</div>
+          <div class="price-label"><span class="fr">pour les cabinets d'avocats</span><span class="ar">لمكاتب المحاماة</span></div>
+          <div class="price-period"><span class="fr">Licence perpétuelle · essai complet de 14 jours</span><span class="ar">ترخيص دائم · تجربة كاملة لمدة 14 يوماً</span></div>
+        </div>
+        <ul class="price-features">
+          <li><svg class="ic"><use href="#i-check"/></svg><span class="fr">Windows 10/11 et Mac (Apple)</span><span class="ar">ويندوز 10/11 وماك (Apple)</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span class="fr">Dossiers, audiences, documents, OCR</span><span class="ar">الملفات والجلسات والوثائق والتعرف الضوئي</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span class="fr">Honoraires, comptabilité, espace client</span><span class="ar">الأتعاب والمحاسبة وفضاء الموكل</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span class="fr">Mises à jour incluses pendant la période choisie</span><span class="ar">تحديثات مشمولة خلال المدة المختارة</span></li>
+        </ul>
+        <div class="price-cta"><a class="btn btn-primary" href="#telecharger"><span class="fr">Télécharger l'essai</span><span class="ar">تحميل التجربة</span></a></div>
+      </div>
+      <div class="price-card">
+        <span class="price-badge soon"><span class="fr">En préparation</span><span class="ar">قيد الإعداد</span></span>
+        <div class="price-header">
+          <div class="price-amount"><span class="fr">Maktabi Santé</span><span class="ar">مكتبي الصحة</span></div>
+          <div class="price-label"><span class="fr">pour les cabinets médicaux</span><span class="ar">للعيادات الطبية</span></div>
+          <div class="price-period"><span class="fr">Pas encore disponible</span><span class="ar">غير متوفر بعد</span></div>
+        </div>
+        <ul class="price-features">
+          <li><svg class="ic"><use href="#i-check"/></svg><span class="fr">Dossiers patients chiffrés au cabinet</span><span class="ar">ملفات المرضى مشفرة في العيادة</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span class="fr">Accès limité à l'équipe soignante</span><span class="ar">ولوج مقتصر على الفريق المعالج</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span class="fr">Rendez-vous, documents et ordonnances</span><span class="ar">المواعيد والوثائق والوصفات</span></li>
+        </ul>
+        <div class="price-cta"><a class="btn btn-outline" href="mailto:contact@maktabi.org?subject=Maktabi%20Sant%C3%A9"><span class="fr">Être informé</span><span class="ar">أخبروني عند الإطلاق</span></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="telecharger" class="download">
+  <div class="container">
+    <div class="section-title">
+      <h2><span class="fr">Télécharger Maktabi.</span><span class="ar">تحميل مكتبي.</span></h2>
+      <p class="fr">Version 0.3.0. Installez-le sur l'ordinateur qui reste au cabinet ; les autres postes s'y connectent depuis leur navigateur.</p>
+      <p class="ar">الإصدار 0.3.0. ثبتوه على الحاسوب الذي يبقى في المكتب؛ وتتصل به الحواسيب الأخرى من متصفحها.</p>
+    </div>
+    <div class="dl-grid">
+      <a class="dl-card" data-dl="win" href="https://github.com/xroster-ai/maktabi-releases/releases/download/v0.3.0/Maktabi-Setup-0.3.0-x64.exe">
+        <span class="dl-os">Windows</span>
+        <span class="dl-req"><span class="fr">Windows 10 ou 11, 64 bits</span><span class="ar">ويندوز 10 أو 11، 64 بت</span></span>
+        <span class="btn btn-primary"><svg class="ic"><use href="#i-download"/></svg><span class="fr">Télécharger</span><span class="ar">تحميل</span></span>
+      </a>
+      <a class="dl-card" data-dl="mac" href="https://github.com/xroster-ai/maktabi-releases/releases/download/v0.3.0/Maktabi-0.3.0-arm64.dmg">
+        <span class="dl-os">Mac</span>
+        <span class="dl-req"><span class="fr">Puce Apple, macOS 13 ou plus</span><span class="ar">شريحة Apple، macOS 13 أو أحدث</span></span>
+        <span class="btn btn-primary"><svg class="ic"><use href="#i-download"/></svg><span class="fr">Télécharger</span><span class="ar">تحميل</span></span>
+      </a>
+    </div>
+    <p class="note fr">Windows peut afficher « Windows a protégé votre ordinateur » : cliquez « Informations complémentaires », puis « Exécuter quand même ». Empreintes SHA-256 : <a href="https://github.com/xroster-ai/maktabi-releases/releases">page des versions</a>.</p>
+    <p class="note ar">قد يعرض ويندوز «حمى ويندوز جهاز الكمبيوتر الخاص بك»: انقروا «معلومات إضافية» ثم «تشغيل على أي حال». بصمات SHA-256: <a href="https://github.com/xroster-ai/maktabi-releases/releases">صفحة الإصدارات</a>.</p>
+  </div>
+</section>
+
+<section class="cta" aria-labelledby="cta-title">
+  <div class="container">
+    <h2 id="cta-title"><span class="fr">Prêt à moderniser votre cabinet ?</span><span class="ar">مستعدون لتحديث مكتبكم؟</span></h2>
+    <p class="fr">Essayez Maktabi 14 jours au cabinet, ou demandez une démonstration.</p>
+    <p class="ar">جربوا مكتبي 14 يوماً في مكتبكم، أو اطلبوا عرضاً.</p>
+    <div class="cta-buttons">
+      <a class="btn btn-light" href="#telecharger"><svg class="ic"><use href="#i-bolt"/></svg><span class="fr">Essai gratuit</span><span class="ar">تجربة مجانية</span></a>
+      <a class="btn btn-dark" href="mailto:contact@maktabi.org?subject=D%C3%A9monstration%20Maktabi"><svg class="ic"><use href="#i-mail"/></svg><span class="fr">Demander une démonstration</span><span class="ar">اطلبوا عرضاً</span></a>
+    </div>
+  </div>
 </section>
 </main>
 
-<footer class="foot">
-  <p><img src="assets/mark.svg" alt="" width="28" height="22"> <span class="fr">Maktabi, logiciel de cabinet installé chez vous.</span><span class="ar">مكتبي، برنامج مكتب مثبت عندكم.</span></p>
-  <p class="small"><a href="mailto:contact@maktabi.org">contact@maktabi.org</a> · © 2026 ORALI LLC</p>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-column">
+        <a class="logo" href="./"><img src="assets/mark.svg" alt="" width="34" height="26"><span>Maktabi</span></a>
+        <p class="fr">Logiciel de cabinet installé chez vous.</p>
+        <p class="ar">برنامج مكتب مثبت عندكم.</p>
+      </div>
+      <div class="footer-column">
+        <h3><span class="fr">Produit</span><span class="ar">المنتج</span></h3>
+        <ul class="footer-links">
+          <li><a href="#fonctions"><span class="fr">Fonctions</span><span class="ar">الوظائف</span></a></li>
+          <li><a href="#securite"><span class="fr">Sécurité</span><span class="ar">الأمان</span></a></li>
+          <li><a href="#telecharger"><span class="fr">Télécharger</span><span class="ar">التحميل</span></a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3><span class="fr">Ressources</span><span class="ar">موارد</span></h3>
+        <ul class="footer-links">
+          <li><a href="https://github.com/xroster-ai/maktabi-releases/releases"><span class="fr">Notes de version</span><span class="ar">ملاحظات الإصدار</span></a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Contact</h3>
+        <ul class="footer-links">
+          <li><a href="mailto:contact@maktabi.org">contact@maktabi.org</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 ORALI LLC</span><span class="fr">Fait pour les cabinets marocains.</span><span class="ar">صُنع لمكاتب المغرب.</span></div>
+  </div>
 </footer>
 </body>
 </html>
