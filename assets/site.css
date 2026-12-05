@@ -1,0 +1,127 @@
+/* Maktabi — maktabi.org. Fonts are served from this site (no third-party requests). */
+@font-face { font-family: "Spectral"; font-weight: 500; font-display: swap; src: url(fonts/spectral-latin-500-normal.woff2) format("woff2"); }
+@font-face { font-family: "Spectral"; font-weight: 600; font-display: swap; src: url(fonts/spectral-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: "Plex Arabic"; font-weight: 400; font-display: swap; src: url(fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200E; }
+@font-face { font-family: "Plex Arabic"; font-weight: 400; font-display: swap; src: url(fonts/ibm-plex-sans-arabic-latin-400-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: "Plex Arabic"; font-weight: 600; font-display: swap; src: url(fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200E; }
+@font-face { font-family: "Plex Arabic"; font-weight: 600; font-display: swap; src: url(fonts/ibm-plex-sans-arabic-latin-600-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+2000-206F, U+20AC, U+2122, U+2212; }
+
+:root {
+  --ink: #142F57;        /* brand navy: titles, buttons */
+  --text: #26313F;       /* body text */
+  --muted: #586374;
+  --paper: #FFFFFF;
+  --manila: #EADCB6;     /* case-folder board */
+  --manila-edge: #D6C394;
+  --seal: #9E2B25;       /* "en préparation" stamp only */
+  --line: #D8DEE7;
+  --focus: #2B63C6;
+  --body: "Plex Arabic", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display: "Spectral", Georgia, serif;
+  --measure: 68ch;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--text); font: 400 1.0625rem/1.6 var(--body); }
+img { max-width: 100%; }
+a { color: var(--ink); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+
+/* One language at a time outside the hero */
+html[lang="fr"] .ar, html[lang="ar"] .fr { display: none !important; }
+
+.skip { position: absolute; inset-inline-start: 12px; top: -60px; background: var(--ink); color: #fff; padding: 8px 14px; z-index: 10; }
+.skip:focus { top: 8px; }
+html, body { overflow-x: clip; }
+
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  max-width: 1120px; margin: 0 auto; padding: 22px 24px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+.brand-name { font: 600 1.25rem/1 var(--display); }
+.brand-name [lang="ar"] { font-family: var(--body); font-weight: 600; margin-inline-start: 6px; }
+.top nav { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+.top nav a { text-decoration: none; color: var(--muted); font-weight: 500; }
+.top nav a:hover { color: var(--ink); }
+.lang { font: inherit; font-weight: 600; color: var(--ink); background: none; border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+.lang:hover { border-color: var(--ink); }
+
+/* Hero: the two languages side by side, like the header of a Moroccan legal document */
+.hero { max-width: 1120px; margin: 0 auto; padding: 56px 24px 72px;
+  display: grid; grid-template-columns: 1fr 1px 1fr; column-gap: 48px; row-gap: 40px; }
+.hero-col p { margin: 0; max-width: 46ch; color: var(--muted); font-size: 1.125rem; }
+.hero-rule { background: var(--ink); opacity: .25; }
+.hero h1, .hero-col .h1-ar { margin: 0 0 20px; color: var(--ink); text-wrap: balance; max-width: none; }
+.hero h1 { font: 600 clamp(2.4rem, 5.4vw, 4.4rem)/1.04 var(--display); letter-spacing: -0.015em; }
+.hero-col .h1-ar { font: 600 clamp(2.2rem, 5vw, 4rem)/1.3 var(--body); }
+.hero-ar { text-align: right; }
+.hero-ar p:not(.h1-ar) { margin-inline-start: auto; font-size: 1.1875rem; line-height: 1.8; }
+.hero-actions { grid-column: 1 / -1; display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 12px 22px; border-radius: 6px;
+  border: 1.5px solid var(--ink); color: var(--ink); text-decoration: none; font-weight: 600; background: var(--paper); }
+.btn:hover { background: #F1F4F9; }
+.btn.primary { background: var(--ink); color: #fff; }
+.btn.primary:hover { background: #0E2343; }
+
+/* Products as case folders */
+.products { max-width: 1120px; margin: 0 auto; padding: 0 24px 24px; display: grid; gap: 56px; }
+.folder { position: relative; }
+.folder-tab { display: inline-block; background: var(--manila); border: 1px solid var(--manila-edge); border-bottom: 0;
+  border-radius: 10px 10px 0 0; padding: 8px 22px 6px; font-weight: 600; color: var(--ink); position: relative; z-index: 1; margin-inline-start: 28px; }
+.folder-body { background: var(--manila); border: 1px solid var(--manila-edge); border-radius: 4px 14px 14px 14px;
+  padding: 36px 40px 40px; margin-top: -1px; }
+html[dir="rtl"] .folder-body { border-radius: 14px 4px 14px 14px; }
+.folder h2 { margin: 0 0 6px; color: var(--ink); font: 600 clamp(1.6rem, 3vw, 2.2rem)/1.15 var(--display); }
+html[lang="ar"] .folder h2, html[lang="ar"] .security h2, html[lang="ar"] .download h2 { font-family: var(--body); line-height: 1.4; }
+.lead { margin: 0 0 28px; color: var(--text); }
+.features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 40px; }
+.features h3 { margin: 0 0 6px; font-size: 1.0625rem; color: var(--ink); }
+.features p { margin: 0; max-width: var(--measure); }
+html[lang="ar"] .features p, html[lang="ar"] .facts dd, html[lang="ar"] .download p { line-height: 1.9; }
+
+.folder-soon .folder-tab, .folder-soon .folder-body { background: #F6EFDD; border-color: #E4D6B0; }
+.folder-soon .folder-body p { max-width: var(--measure); margin: 0; }
+.stamp { display: inline-block; float: inline-end; margin: 0 0 12px 16px !important; padding: 6px 14px; color: var(--seal);
+  border: 2px solid var(--seal); border-radius: 6px; font-weight: 600; transform: rotate(-4deg); }
+html[dir="rtl"] .stamp { margin: 0 16px 12px 0 !important; transform: rotate(4deg); }
+
+/* Security */
+.security, .download { max-width: 1120px; margin: 0 auto; padding: 80px 24px 24px; }
+.security h2, .download h2 { margin: 0 0 28px; color: var(--ink); font: 600 clamp(1.6rem, 3vw, 2.2rem)/1.15 var(--display); }
+.facts { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; }
+.facts > div { border-top: 1px solid var(--line); padding: 20px 0 24px; }
+.facts dt { font-weight: 600; color: var(--ink); margin-bottom: 6px; }
+.facts dd { margin: 0; max-width: var(--measure); }
+
+/* Download */
+.download > p { max-width: var(--measure); margin: 0 0 24px; }
+.dl-buttons { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+.dl-buttons .btn.is-yours { outline: 3px solid var(--manila-edge); outline-offset: 2px; }
+.note { color: var(--muted); font-size: .9375rem; }
+.steps { margin: 32px 0 0; padding-inline-start: 1.3em; max-width: var(--measure); }
+.steps li { margin-bottom: 8px; padding-inline-start: 4px; }
+
+.foot { max-width: 1120px; margin: 72px auto 0; padding: 28px 24px 40px; border-top: 1px solid var(--line); color: var(--muted);
+  display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+.foot p { margin: 0; display: flex; align-items: center; gap: 10px; }
+.small { font-size: .875rem; }
+
+@media (max-width: 800px) {
+  .hero { grid-template-columns: 1fr; padding-top: 32px; }
+  .hero-rule { height: 1px; width: 64px; }
+  .hero-ar .hero-rule { justify-self: end; }
+  .features, .facts { grid-template-columns: 1fr; }
+  .folder-body { padding: 26px 22px 28px; }
+  .top nav { gap: 14px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .stamp { animation: stamp .5s cubic-bezier(.2,.9,.3,1.4) .3s both; }
+  @keyframes stamp { from { opacity: 0; transform: rotate(-4deg) scale(1.6); } to { opacity: 1; transform: rotate(-4deg) scale(1); } }
+  html[dir="rtl"] .stamp { animation-name: stamp-rtl; }
+  @keyframes stamp-rtl { from { opacity: 0; transform: rotate(4deg) scale(1.6); } to { opacity: 1; transform: rotate(4deg) scale(1); } }
+}
+/* Arabic readers: Arabic column first (on the right) */
+html[dir="rtl"] .hero-ar { order: -2; }
+html[dir="rtl"] .hero-rule { order: -1; }
+html[dir="rtl"] .hero-fr { text-align: left; }
+html[dir="rtl"] .hero-fr p { margin-inline-end: auto; }
