@@ -198,3 +198,4 @@ html[lang="ar"] .footer-column h3 { font-family: var(--font-ar); }
   @keyframes heroZoom { from { transform: scale(1.08); } to { transform: scale(1.02); } }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .feature-card, .dl-card, .btn { transition: none; } }
+.section-title .law-tag { margin-bottom: 18px; }
