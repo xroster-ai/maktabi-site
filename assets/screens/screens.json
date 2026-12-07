@@ -1,0 +1,121 @@
+{
+ "law-ai-ar": {
+  "width": 1280,
+  "height": 800,
+  "bytes_1x": 55304,
+  "bytes_2x": 105336,
+  "alt": "مكتبي: تحليل ملف بالذكاء الاصطناعي مفتوح فوق الملف، مع الملخص والآجال التي يحسبها مكتبي والخطوات المقبلة."
+ },
+ "law-ai-fr": {
+  "width": 1280,
+  "height": 800,
+  "bytes_1x": 68176,
+  "bytes_2x": 137494,
+  "alt": "Maktabi : une analyse IA du dossier ouverte par-dessus le dossier, avec le résumé, les délais calculés par Maktabi et les prochaines étapes."
+ },
+ "law-dark-fr": {
+  "width": 1280,
+  "height": 800,
+  "bytes_1x": 48290,
+  "bytes_2x": 95550,
+  "alt": "Maktabi en apparence sombre : la liste des audiences."
+ },
+ "law-editor-ar": {
+  "width": 1280,
+  "height": 800,
+  "bytes_1x": 45784,
+  "bytes_2x": 92170,
+  "alt": "مكتبي: محرر الوثائق، مع حقول الملف مميزة داخل النص ولائحة المتغيرات."
+ },
+ "law-editor-fr": {
+  "width": 1280,
+  "height": 800,
+  "bytes_1x": 62570,
+  "bytes_2x": 131750,
+  "alt": "Maktabi : l'éditeur de rédaction, avec les champs du dossier surlignés dans le texte et la liste des variables."
+ },
+ "law-fee-note-ar": {
+  "width": 1280,
+  "height": 800,
+  "bytes_1x": 56152,
+  "bytes_2x": 110152,
+  "alt": "مكتبي: مذكرة أتعاب صادرة، مع الضريبة على القيمة المضافة والأداءات المتوصل بها والباقي."
+ },
+ "law-fee-note-fr": {
+  "width": 1280,
+  "height": 800,
+  "bytes_1x": 59490,
+  "bytes_2x": 121220,
+  "alt": "Maktabi : une note d'honoraires émise, avec la TVA, les paiements reçus et le reste à payer."
+ },
+ "law-hearings-ar": {
+  "width": 1280,
+  "height": 800,
+  "bytes_1x": 44178,
+  "bytes_2x": 85010,
+  "alt": "مكتبي: قائمة الجلسات، حسب اليوم والمحكمة، جاهزة للطباعة."
+ },
+ "law-hearings-fr": {
+  "width": 1280,
+  "height": 800,
+  "bytes_1x": 49370,
+  "bytes_2x": 99202,
+  "alt": "Maktabi : la liste des audiences, par jour et par tribunal, prête à imprimer."
+ },
+ "law-matter-ar": {
+  "width": 1280,
+  "height": 800,
+  "bytes_1x": 54848,
+  "bytes_2x": 101410,
+  "alt": "مكتبي: صفحة ملف، مع الجلسة المقبلة والآجال المفتوحة وتبويباته: المسطرة، الوثائق، التحرير، الأتعاب، تحليل الذكاء الاصطناعي."
+ },
+ "law-matter-fr": {
+  "width": 1280,
+  "height": 800,
+  "bytes_1x": 63258,
+  "bytes_2x": 124656,
+  "alt": "Maktabi : la page d'un dossier, avec la prochaine audience, les délais ouverts et ses onglets Procédure, Documents, Rédaction, Honoraires, Analyse IA."
+ },
+ "law-payments-ar": {
+  "width": 1280,
+  "height": 800,
+  "bytes_1x": 61180,
+  "bytes_2x": 116496,
+  "alt": "مكتبي: الأتعاب › المقبوضات، كل أداءات فترة معينة، حسب طريقة الأداء."
+ },
+ "law-payments-fr": {
+  "width": 1280,
+  "height": 800,
+  "bytes_1x": 68930,
+  "bytes_2x": 136180,
+  "alt": "Maktabi : Honoraires › Encaissements, tous les paiements d'une période, par mode de paiement."
+ },
+ "law-portal-ar": {
+  "width": 390,
+  "height": 844,
+  "bytes_1x": 29440,
+  "bytes_2x": 55464,
+  "alt": "مكتبي: فضاء الموكل على الهاتف، مع حالة الملف والجلسة المقبلة والرسائل."
+ },
+ "law-portal-fr": {
+  "width": 390,
+  "height": 844,
+  "bytes_1x": 32000,
+  "bytes_2x": 62676,
+  "alt": "Maktabi : l'espace client sur un téléphone, avec l'état du dossier, la prochaine audience et les messages."
+ },
+ "law-today-ar": {
+  "width": 1280,
+  "height": 800,
+  "bytes_1x": 46306,
+  "bytes_2x": 90604,
+  "alt": "مكتبي: صفحة اليوم، مع التذكيرات وجلسات اليوم والمواعيد والمهام."
+ },
+ "law-today-fr": {
+  "width": 1280,
+  "height": 800,
+  "bytes_1x": 54648,
+  "bytes_2x": 113040,
+  "alt": "Maktabi : la page Aujourd'hui, avec les rappels, les audiences du jour, les rendez-vous et les tâches."
+ }
+}
