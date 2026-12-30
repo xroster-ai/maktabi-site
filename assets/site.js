@@ -23,7 +23,7 @@ var OFFER = {
     if (window.maktabiSetLang) window.maktabiSetLang(l); else { root.lang = l; root.dir = l === "ar" ? "rtl" : "ltr"; }
     document.querySelectorAll("[data-lang]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.lang === l)); });
   }
-  setLang(root.lang === "ar" ? "ar" : "fr");
+  setLang(root.lang === "ar" ? "ar" : root.lang === "en" ? "en" : "fr");
   document.querySelectorAll("[data-lang]").forEach(function (b) { b.addEventListener("click", function () { setLang(b.dataset.lang); }); });
   var header = document.querySelector(".site-header");
   function onScroll() { if (header) header.classList.toggle("scrolled", window.scrollY > 8); }
@@ -39,13 +39,14 @@ var OFFER = {
   function q(sel) { return document.querySelector('[data-offer="' + sel + '"]'); }
   // amounts are isolated left-to-right (U+2066 … U+2069) so that « 792 USD » keeps its order inside Arabic text
   function amount(n) { return "\u2066" + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "\u202f") + "\u00a0" + OFFER.currency + "\u2069"; }
-  function ttc(n, lang) { return amount(n) + (OFFER.taxesIncluded ? (lang === "ar" ? " شاملة للضرائب" : " TTC") : ""); }
-  function both(el, fr, ar) {
+  function ttc(n, lang) { return amount(n) + (OFFER.taxesIncluded ? (lang === "ar" ? " شاملة للضرائب" : lang === "en" ? " tax incl." : " TTC") : ""); }
+  function both(el, fr, ar, en) {
     if (!el) return;
     el.textContent = "";
     var a = document.createElement("span"); a.className = "fr"; a.textContent = fr;
     var b = document.createElement("span"); b.className = "ar"; b.textContent = ar;
     el.appendChild(a); el.appendChild(b);
+    if (en != null) { var c = document.createElement("span"); c.className = "en"; c.textContent = en; el.appendChild(c); }
   }
   if (typeof OFFER.price === "number") {
     var price = q("price");
@@ -54,33 +55,38 @@ var OFFER = {
     price.appendChild(num);
     if (OFFER.taxesIncluded) {
       var t = document.createElement("span"); t.className = "price-tax";
-      both(t, "taxes incluses (TTC)", "شاملة للضرائب");
+      both(t, "taxes incluses (TTC)", "شاملة للضرائب", "taxes included");
       price.appendChild(t);
     }
     var n = OFFER.includedComputers;
     both(q("seats"), "Licence perpétuelle · " + n + " ordinateurs inclus · paiement unique",
-         "ترخيص دائم · " + n + " حواسيب مشمولة · أداء مرة واحدة");
+         "ترخيص دائم · " + n + " حواسيب مشمولة · أداء مرة واحدة",
+         "Perpetual licence · " + n + " computers included · one-time payment");
     if (OFFER.extraComputerPrice) {
       var ex = 5, total = OFFER.price + (ex - n) * OFFER.extraComputerPrice;
       both(q("extra"), "+\u00a0" + ttc(OFFER.extraComputerPrice, "fr") + " par ordinateur supplémentaire, jusqu'à " + OFFER.maxComputers +
            " ordinateurs. Exemple : " + ex + " ordinateurs = " + ttc(total, "fr") + ".",
            "+\u00a0" + ttc(OFFER.extraComputerPrice, "ar") + " عن كل حاسوب إضافي، إلى غاية " + OFFER.maxComputers +
-           " حاسوباً. مثال: " + ex + " حواسيب = " + ttc(total, "ar") + ".");
+           " حاسوباً. مثال: " + ex + " حواسيب = " + ttc(total, "ar") + ".",
+           "+\u00a0" + ttc(OFFER.extraComputerPrice, "en") + " per additional computer, up to " + OFFER.maxComputers +
+           " computers. Example: " + ex + " computers = " + ttc(total, "en"));   // ttc already ends with "incl." — no extra period
     }
   }
   if (OFFER.updateYears) {
     var y = OFFER.updateYears;
-    var fr = q("updates-fr"), ar = q("updates-ar");
+    var fr = q("updates-fr"), ar = q("updates-ar"), en = q("updates-en");
     if (fr) fr.textContent = "Mises à jour incluses pendant " + y + " ans";
     if (ar) ar.textContent = y === 2 ? "التحديثات مشمولة لمدة سنتين" : "التحديثات مشمولة لمدة " + y + " سنوات";
+    if (en) en.textContent = "Updates included for " + y + (y === 1 ? " year" : " years");
   }
   var buy = q("buy");
   if (buy && /^https:\/\//.test(OFFER.buyUrl)) {
     buy.href = OFFER.buyUrl;
     buy.rel = "external noopener";
-    var bf = q("buy-fr"), ba = q("buy-ar");
+    var bf = q("buy-fr"), ba = q("buy-ar"), be = q("buy-en");
     if (bf) bf.textContent = "Acheter la licence";
     if (ba) ba.textContent = "شراء الترخيص";
+    if (be) be.textContent = "Buy the licence";
     var note = q("note");
     if (note) note.hidden = false;
   }
